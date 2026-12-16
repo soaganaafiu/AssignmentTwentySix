@@ -98,12 +98,12 @@ public class Phonebook {
 
     public static int login(String username, String password) {
 
-        for (int i = 0; i < usernames.length; i++) {
+        for (int index = 0; index < usernames.length; index++) {
 
-            if (usernames[i].equals(username) &&
-                    passwords[i].equals(password)) {
+            if (usernames[index].equals(username) &&
+                    passwords[index].equals(password)) {
 
-                return i;
+                return index;
             }
         }
 
@@ -114,8 +114,8 @@ public class Phonebook {
 
         System.out.println("\n===== " + usernames[currentUser].toUpperCase() + "'S CONTACTS =====");
 
-        for (int i = 0; i < names[currentUser].length; i++) {
-            System.out.println((i + 1) + ". " + names[currentUser][i]);
+        for (int index = 0; index < names[currentUser].length; index++) {
+            System.out.println((index + 1) + ". " + names[currentUser][index]);
         }
     }
 

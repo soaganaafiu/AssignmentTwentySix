@@ -25,13 +25,13 @@ public class Airline {
         seats[1] = new char[5][4];
         seats[2] = new char[6][4];
 
-        for (int i = 0; i < seats.length; i++) {
+        for (int index = 0; index < seats.length; index++) {
 
-            for (int row = 0; row < seats[i].length; row++) {
+            for (int row = 0; row < seats[index].length; row++) {
 
-                for (int col = 0; col < seats[i][row].length; col++) {
+                for (int column = 0; column < seats[index][row].length; column++) {
 
-                    seats[i][row][col] = 'O';
+                    seats[index][row][column] = 'O';
 
                 }
             }
@@ -46,9 +46,9 @@ public class Airline {
                 Flights from Lagos
                 """);
 
-        for (int i = 0; i < flight.length; i++) {
+        for (int index = 0; index < flight.length; index++) {
 
-            System.out.println((i + 1) + ". " + destination[i] + " " + flight[i]);
+            System.out.println((index + 1) + ". " + destination[index] + " " + flight[index]);
 
         }
 
@@ -72,23 +72,23 @@ public class Airline {
             int row = input.nextInt();
 
             System.out.print("Enter seat number: ");
-            int col = input.nextInt();
+            int column = input.nextInt();
 
             row--;
-            col--;
+            column--;
 
             if (row < 0 || row >= seats[selected].length ||
-                    col < 0 || col >= seats[selected][row].length) {
+                    column < 0 || column >= seats[selected][row].length) {
 
                 System.out.println("Invalid seat position.");
 
-            } else if (seats[selected][row][col] == 'X') {
+            } else if (seats[selected][row][column] == 'X') {
 
                 System.out.println("This seat is already reserved.");
 
             } else {
 
-                seats[selected][row][col] = 'X';
+                seats[selected][row][column] = 'X';
 
                 System.out.println("Seat reserved successfully!");
 
@@ -104,9 +104,9 @@ public class Airline {
 
         System.out.print("     ");
 
-        for (int col = 0; col < seats[selected][0].length; col++) {
+        for (int column = 0; column < seats[selected][0].length; column++) {
 
-            System.out.print((col + 1) + " ");
+            System.out.print((column + 1) + " ");
 
         }
 
@@ -116,9 +116,9 @@ public class Airline {
 
             System.out.print("Row " + (row + 1) + " ");
 
-            for (int col = 0; col < seats[selected][row].length; col++) {
+            for (int column = 0; column < seats[selected][row].length; column++) {
 
-                System.out.print(seats[selected][row][col] + " ");
+                System.out.print(seats[selected][row][column] + " ");
 
             }
 
